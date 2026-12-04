@@ -3,9 +3,10 @@
 ## Purpose
 
 For parents whose child **took the AATG practice test**. Your child's
-test account is already set up, so there's not much left to do. This page
-is a short double-check, a few days before the exam, so nothing goes wrong
-on exam day.
+test account is already set up, and their laptop worked at the practice
+test. The goal now is simple: **change nothing**. This page is a short
+double-check, a few days before the exam, that everything is still the
+way it was at the practice test.
 
 Didn't your child take the practice test? Use
 [Get your child's laptop ready for the AATG exam](parents-laptop-setup.md)
@@ -14,37 +15,50 @@ instead.
 !!! warning "Translation tools can get your child disqualified"
 
     The test watches for translation tools. If one is turned on, your child
-    can be **disqualified**. Please check them again, even if they were off
-    at the practice test.
+    can be **disqualified**. If anything was turned back on since the
+    practice test, turn it off again.
 
 ## Prerequisites
 
-- The same laptop and headset your child used at the practice test.
+- The **same** laptop, headset, and charger your child used at the
+  practice test.
 - About 10 minutes.
 
 ## Steps
 
-1. **Different laptop than at the practice test?** Do the full
-   [laptop preparation](parents-laptop-setup.md) instead of this list.
-2. **Fix anything that went wrong at the practice test.** Ask your child:
-   did the sound, Wi-Fi, or browser cause trouble, or did they have to
-   borrow a GSSB laptop or headset? Fix it now with the matching step on
-   the [laptop preparation](parents-laptop-setup.md) page, or tell your
-   child's teacher before exam day.
-3. **Update the browser.** Updates came out since the practice test. See
-   [Update the browser](parents-laptop-setup.md#browser).
-4. **Check translation tools are still off.** Updates, new extensions, or
-   someone else using the laptop can turn them back on. See
-   [Turn off translation tools](parents-laptop-setup.md#translation).
-5. **Check that no VPN is on.** See
-   [Turn off any VPN](parents-laptop-setup.md#vpn).
-6. **Test the headset** once more by playing a video. See
-   [Test the headset](parents-laptop-setup.md#audio).
-7. **Check your child remembers their email password.** Have them sign in at
-   [office.com](https://www.office.com/) with their `student.gssb.org`
-   email address. Forgotten? Tell the teacher before exam day; the IT
-   team can reset it.
-8. **The night before:** charge the laptop fully, then pack the laptop,
+1. **Bring the exact same equipment.** Your child should bring the
+   **same laptop**, the **same headset**, and the laptop's charger, and
+   use the **same browser** as at the practice test. Please don't switch
+   to a new or borrowed laptop, or a different headset: those haven't
+   been tested, and fixing them on exam day takes test time.
+    - Has to be a different laptop? Do the full
+      [laptop preparation](parents-laptop-setup.md) with it instead of
+      this list.
+2. **Think about what changed since the practice test.** Ask your child
+   too. Did anyone:
+    - turn a **VPN** back on?
+    - turn a **translation tool** back on, or install a translation
+      extension or app?
+    - install new browser extensions or programs?
+    - lend the laptop to someone else, or reset it?
+    - change the **school email password**?
+
+    If anything changed, undo it. The
+    [laptop preparation](parents-laptop-setup.md) page shows how:
+    [Turn off translation tools](parents-laptop-setup.md#translation),
+    [Turn off any VPN](parents-laptop-setup.md#vpn).
+3. **Don't change anything else** before the exam. Don't install
+   anything new, change settings, or change passwords. Normal automatic
+   updates are fine; just don't go looking for new ones.
+4. **Fix anything that went wrong at the practice test.** Did the sound,
+   Wi-Fi, or browser cause trouble, or did your child have to borrow a
+   GSSB laptop or headset? Tell your child's teacher before exam day, so
+   a GSSB laptop or headset can be ready.
+5. **Check the headset still works.** Plug it in and play a short video.
+   Only check; don't change any settings.
+6. **Check your child remembers their email password**, the one for
+   their `student.gssb.org` address.
+7. **The night before:** charge the laptop fully, then pack the laptop,
    **the charger**, and the headset.
 
 ## Troubleshooting
