@@ -72,6 +72,9 @@ nav:
   - AATG:
       - Exam registration: aatg/index.md
       - Practice test: aatg/practice-test.md
+      - For parents:
+          - Laptop preparation: aatg/parents-laptop-setup.md
+          - Final check before the exam: aatg/parents-exam-check.md
   - IT scripts:
       - it-scripts/index.md
       - sycamore: it-scripts/sycamore.md

@@ -12,7 +12,9 @@ done it before.
 - **[Common issues](common-issues/projector.md)**: quick fixes for everyday
   problems, like a projector that shows nothing.
 - **[AATG](aatg/index.md)**: registering students for the National German
-  Exam.
+  Exam, the practice test, and laptop checklists for parents
+  ([no practice test yet](aatg/parents-laptop-setup.md),
+  [took the practice test](aatg/parents-exam-check.md)).
 - **[IT scripts](it-scripts/index.md)**: what each repo in the
   [it-gssb](https://github.com/it-gssb) organization does, and how to run it.
 - **[Templates & examples](templates/index.md)**: copy-and-fill starting
