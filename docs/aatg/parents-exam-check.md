@@ -41,7 +41,17 @@ instead.
    or browser caused trouble at the practice test, or your child had to
    borrow a GSSB laptop or headset, tell your child's teacher before exam
    day so a replacement can be ready.
-5. **The night before:** plug in the headset and play a short video to
+5. **Check that the test websites open.** On the exam laptop and browser:
+    1. Go to [office.com](https://www.office.com/), have your child sign in
+       with their `student.gssb.org` email address and password, and open
+       `Outlook`. If the password doesn't work, tell the teacher before
+       exam day.
+    2. Go to [class.lingco.io](https://class.lingco.io/) and check that the
+       sign-in page loads. Your child doesn't need to sign in.
+
+    If a page doesn't load, check for a VPN, parental controls, or a
+    security program that blocks websites.
+6. **The night before:** plug in the headset and play a short video to
    check the sound. Then charge the laptop fully and pack it with the
    charger and headset.
 
