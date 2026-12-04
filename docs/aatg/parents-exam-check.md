@@ -14,6 +14,7 @@ instead.
 ## Prerequisites
 
 - The laptop, headset, and charger your child used at the practice test.
+- Charged batteries.
 
 ## Steps
 
