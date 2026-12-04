@@ -2,70 +2,53 @@
 
 ## Purpose
 
-For parents whose child **took the AATG practice test**. Your child's
-test account is already set up, and their laptop worked at the practice
-test. The goal now is simple: **change nothing**. This page is a short
-double-check, a few days before the exam, that everything is still the
-way it was at the practice test.
+For parents whose child took the AATG practice test. Your child's laptop
+and test account worked at the practice test, so the best preparation now
+is to keep everything as it was. Go through this list a few days before
+the exam.
 
-Didn't your child take the practice test? Use
+If your child didn't take the practice test, use
 [Get your child's laptop ready for the AATG exam](parents-laptop-setup.md)
 instead.
 
-!!! warning "Translation tools can get your child disqualified"
-
-    The test watches for translation tools. If one is turned on, your child
-    can be **disqualified**. If anything was turned back on since the
-    practice test, turn it off again.
-
 ## Prerequisites
 
-- The **same** laptop, headset, and charger your child used at the
-  practice test.
-- About 10 minutes.
+- The laptop, headset, and charger your child used at the practice test.
 
 ## Steps
 
-1. **Bring the exact same equipment.** Your child should bring the
-   **same laptop**, the **same headset**, and the laptop's charger, and
-   use the **same browser** as at the practice test. Please don't switch
-   to a new or borrowed laptop, or a different headset: those haven't
-   been tested, and fixing them on exam day takes test time.
-    - Has to be a different laptop? Do the full
-      [laptop preparation](parents-laptop-setup.md) with it instead of
-      this list.
-2. **Think about what changed since the practice test.** Ask your child
-   too. Did anyone:
-    - turn a **VPN** back on?
-    - turn a **translation tool** back on, or install a translation
-      extension or app?
-    - install new browser extensions or programs?
-    - lend the laptop to someone else, or reset it?
-    - change the **school email password**?
-
-    If anything changed, undo it. The
-    [laptop preparation](parents-laptop-setup.md) page shows how:
-    [Turn off translation tools](parents-laptop-setup.md#translation),
-    [Turn off any VPN](parents-laptop-setup.md#vpn).
-3. **Don't change anything else** before the exam. Don't install
-   anything new, change settings, or change passwords. Normal automatic
-   updates are fine; just don't go looking for new ones.
-4. **Fix anything that went wrong at the practice test.** Did the sound,
-   Wi-Fi, or browser cause trouble, or did your child have to borrow a
-   GSSB laptop or headset? Tell your child's teacher before exam day, so
-   a GSSB laptop or headset can be ready.
-5. **Check the headset still works.** Plug it in and play a short video.
-   Only check; don't change any settings.
-6. **Check your child remembers their email password**, the one for
-   their `student.gssb.org` address.
-7. **The night before:** charge the laptop fully, then pack the laptop,
-   **the charger**, and the headset.
+1. **Use the same laptop and headset.** On exam day, your child should
+   bring the same laptop, headset, and charger as at the practice test,
+   and use the same browser. A different laptop or headset hasn't been
+   tested, and fixing problems on exam day costs test time. If your child
+   has to use a different laptop, or the laptop was reset, go through
+   [laptop preparation](parents-laptop-setup.md) instead of this list.
+2. **Undo anything that changed since the practice test.** Ask your child
+   too. Look for:
+    - A VPN that was turned back on. See
+      [Turn off any VPN](parents-laptop-setup.md#vpn).
+    - A translation tool that was turned back on, or a new translation
+      extension or app. A translation tool can get your child
+      **disqualified**. See
+      [Turn off translation tools](parents-laptop-setup.md#translation).
+    - A changed school email password. Make sure your child knows the new
+      one.
+3. **Leave everything else alone until the exam.** Don't install programs
+   or browser extensions, and don't change settings or passwords.
+   Automatic updates are fine.
+4. **Tell the teacher about practice-test problems.** If the sound, Wi-Fi,
+   or browser caused trouble at the practice test, or your child had to
+   borrow a GSSB laptop or headset, tell your child's teacher before exam
+   day so a replacement can be ready.
+5. **The night before:** plug in the headset and play a short video to
+   check the sound. Then charge the laptop fully and pack it with the
+   charger and headset.
 
 ## Troubleshooting
 
 See [Troubleshooting](parents-laptop-setup.md#troubleshooting) on the
 laptop preparation page. If you can't fix something, tell your child's
-teacher **before** exam day. GSSB can lend headsets and Chromebooks.
+teacher before exam day. GSSB can lend headsets and Chromebooks.
 
 ## Owner
 
