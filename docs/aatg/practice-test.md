@@ -58,6 +58,12 @@ teachers and IT helpers.
       [Troubleshooting](#troubleshooting).
 6. **Fill out the questionnaire.** Click `Start questionnaire`, near the
    bottom right, then answer all the questions.
+
+    !!! note "Don't skip the questionnaire"
+
+        Fill out the questionnaire completely **before** you start the
+        practice test.
+
 7. **Start the practice test.**
     1. Click `Dashboard` in the menu on the left.
     2. Near where you found `Start questionnaire`, click the button to
